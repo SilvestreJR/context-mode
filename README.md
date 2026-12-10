@@ -1,4 +1,4 @@
-# Context Mode
+# Context Mode TEXTE
 
 **A free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.**
 
